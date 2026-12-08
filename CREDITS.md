@@ -51,6 +51,7 @@
 - **동현랭 v1.55 실행기:** MIT. 원 저작권과 전문은 `DONGHYUN-MIT.txt`에 있다.
 - **문서 변환기:** Marked 15.0.12. 빌드할 때만 쓴다. MIT 및 관련 고지는 `MARKED-MIT.txt`에 있다.
 - **글꼴:** Black Han Sans, Nanum Gothic Coding, Pretendard. SIL Open Font License 전문을 각 파일과 함께 넣었다.
+- **띠의 ‘맅’ 글자:** 검은고딕에 없는 글자라, 같은 글꼴의 ㄹ·ㅣ·ㅌ 윤곽을 모아 만든 한 글자짜리 글꼴을 [동현맅](https://github.com/Raspberry-Kim/donghyun-lab25)에서 가져왔다(`fonts/DonghyunRit-Display.woff2`, SIL Open Font License 1.1).
 - **접촉 효과음:** 코드가 직접 만들어 내는 짧은 소리다. 처음에는 꺼져 있고, 동현랭 명령 8로만 켤 수 있다.
 
 MIT 코드와 ODbL 데이터는 서로 다른 권리 대상이다. 그래서 완성 HTML 전체를 아무 조건 없는 MIT라고 소개하지 않는다. 연구 논문은 근거로 인용했고, 논문의 그림이나 본문은 앱에 옮겨 오지 않았다.
